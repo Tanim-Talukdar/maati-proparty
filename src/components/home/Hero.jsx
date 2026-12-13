@@ -10,7 +10,7 @@ export default function Hero() {
           alt="Maati Properties - 20 Years"
           fetchPriority="high"
           loading="eager"
-          className="block h-auto w-full object-contain"
+          className="block h-[200px] w-full object-fill sm:h-[360px] md:h-auto"
         />
       </div>
     </section>
