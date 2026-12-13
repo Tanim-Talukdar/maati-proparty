@@ -1,0 +1,46 @@
+{
+  "eyebrow": "About Maati Properties",
+  "title": "It all started when...",
+  "intro": "Maati Properties Limited is a family-owned real estate development company dedicated to creating distinctive, high-quality living spaces in Bangladesh.",
+  "image": "https://pub-25dc211990ff42e79dea4440743c2be6.r2.dev/Maati%20Buildings/Banner%20Graphics/2.webp",
+  "founded": "2007",
+  "sections": [
+    {
+      "title": "Our Beginning",
+      "content": "Incorporated in 2007 and founded by Shamim Ahmed, the company has built a strong reputation through years of experience, thoughtful design, and a commitment to delivering homes that combine comfort, functionality, and lasting value."
+    },
+    {
+      "title": "A New Direction",
+      "content": "During our early years, we primarily focused on developing luxurious, high-end residential apartments. As housing needs and lifestyles evolved, we embraced a new direction. Since 2021, Maati Properties has focused on developing modern studio apartments designed for convenience, efficient living, and the changing needs of residents and property investors."
+    },
+    {
+      "title": "Recognized & Connected",
+      "content": "Maati Properties Limited is a certified member of the Real Estate and Housing Association of Bangladesh, commonly known as REHAB.",
+      "linkText": "View Official REHAB Membership",
+      "link": "https://www.rehab-bd.org/member-details/1550"
+    }
+  ],
+  "leadership": {
+    "eyebrow": "The People Behind Maati",
+    "title": "Family-led. Future-focused.",
+    "paragraphs": [
+      "As a private limited company, Maati Properties is proudly operated as a family business. Rakhi Mustare serves as Chairman, while Shomoy Ahmed Shonglaap and Aafwan Ahmed Sheersho serve as Directors.",
+      "Together, we continue the vision established by our founder while introducing fresh ideas and modern approaches to real estate development."
+    ]
+  },
+  "philosophy": {
+    "eyebrow": "Our Philosophy",
+    "title": "More Than Buildings. Better Living.",
+    "paragraphs": [
+      "At Maati Properties, we believe that real estate should be more than buildings. It should create opportunities, improve lifestyles, and respond meaningfully to the needs of the people who live in and invest in our properties.",
+      "We continuously work to improve our services, expand our portfolio, and explore unique and innovative concepts that distinguish our developments."
+    ]
+  },
+  "closing": {
+    "eyebrow": "Looking Ahead",
+    "title": "Rooted in family values. Driven by innovation.",
+    "description": "Maati Properties Limited remains committed to creating better living experiences and contributing to the future of real estate in Bangladesh.",
+    "buttonText": "Connect With Us",
+    "buttonLink": "/#contact"
+  }
+}
