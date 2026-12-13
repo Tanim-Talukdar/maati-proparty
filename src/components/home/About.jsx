@@ -41,7 +41,7 @@ function Accordion({ title, children, defaultOpen = false }) {
 
 export default function About() {
   return (
-    <section id="about" className="bg-white py-20 md:py-28">
+    <section id="about" className="bg-[#e4e4e4] py-20 md:py-28">
       <div className="container-main">
 
         {/* Header */}

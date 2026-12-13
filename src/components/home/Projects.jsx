@@ -4,7 +4,7 @@ import ProjectCard from "@/components/projects/ProjectCard";
 
 export default function Projects() {
   return (
-    <section id="projects" className="bg-white py-24 md:py-32">
+    <section id="projects" className="bg-[#F7F6F3] py-24 md:py-32">
       <div className="container-main">
         <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div>

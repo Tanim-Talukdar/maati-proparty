@@ -47,7 +47,7 @@ export default function Contact() {
   ].filter((item) => item.url);
 
   return (
-    <section id="contact" className="bg-[#F7F7F7] py-20 md:py-28">
+    <section id="contact" className="bg-[#f0f0f0] py-20 md:py-28">
       <div className="container-main">
         <div className="grid gap-14 lg:grid-cols-2 lg:gap-20">
 

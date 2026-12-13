@@ -1,52 +1,62 @@
 
 import Link from "next/link";
-import { ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowUpRight, MapPin, Ruler } from "lucide-react";
 
 export default function ProjectCard({ project, index }) {
   return (
     <Link
       href={`/projects/${project.slug}`}
-      className="group block"
+      className="group block border border-neutral-200 bg-white transition-all duration-300 hover:border-[#C9434B]"
     >
-      <div className="relative aspect-[4/3] overflow-hidden bg-neutral-200">
+      {/* Image */}
+      <div className="relative w-full overflow-hidden bg-[#F7F6F3]">
         <img
           src={project.coverImage}
           alt={project.name}
           loading="lazy"
-          className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+          className="block h-auto w-full"
         />
 
-        <span className="absolute left-5 top-5 bg-white px-4 py-2 text-[10px] font-bold uppercase tracking-widest text-[#C9434B]">
-          {project.status}
-        </span>
+        {project.status && (
+          <span className="absolute left-4 top-4 bg-[#C9434B] px-4 py-2 text-[10px] font-semibold uppercase tracking-widest text-white">
+            {project.status}
+          </span>
+        )}
 
-        <div className="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center bg-[#C9434B] text-white transition group-hover:bg-black">
-          <ArrowUpRight size={22} />
-        </div>
+        <span className="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center bg-white text-[#C9434B] transition-colors duration-300 group-hover:bg-[#C9434B] group-hover:text-white">
+          <ArrowUpRight size={20} />
+        </span>
       </div>
 
-      <div className="flex items-start justify-between gap-4 py-6">
-        <div className="min-w-0">
+      {/* Project Information */}
+      <div className="p-6 bg-[#1b1717] ">
+        <div className="flex items-center justify-between">
+          <span className="text-xs font-medium uppercase tracking-[0.2em] text-[#C9434B]">
+            {project.category}
+          </span>
 
-          <h3 className="mt-2 text-xl font-semibold tracking-tight md:text-2xl">
-            {project.name}
-          </h3>
+          <span className="text-xs text-neutral-400">
+            {String(index + 1).padStart(2, "0")}
+          </span>
+        </div>
 
-          <p className="mt-3 flex items-center gap-2 text-sm text-neutral-500">
-            <MapPin size={15} className="shrink-0" />
+        <h3 className="mt-3 text-2xl font-semibold tracking-tight text-white transition-colors duration-300 group-hover:text-[#C9434B]">
+          {project.name}
+        </h3>
+
+        <div className="mt-5 space-y-3 border-t border-neutral-200 pt-5">
+          <p className="flex items-center gap-3 text-sm text-neutral-300">
+            <MapPin size={16} className="shrink-0 text-[#C9434B]" />
             {project.location}
           </p>
 
           {project.size && (
-            <p className="mt-2 text-sm text-neutral-500">
+            <p className="flex items-center gap-3 text-sm text-neutral-300">
+              <Ruler size={16} className="shrink-0 text-[#C9434B]" />
               {project.size}
             </p>
           )}
         </div>
-
-        <span className="mt-6 shrink-0 text-xs font-medium text-neutral-500">
-          {project.category}
-        </span>
       </div>
     </Link>
   );
